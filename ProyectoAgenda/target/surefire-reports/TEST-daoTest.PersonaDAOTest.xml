@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="daoTest.PersonaDAOTest" time="1.187" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\Luz Urbano\Documents\NetBeansProjects\ProyectoAgenda\target\test-classes;C:\Users\Luz Urbano\Documents\NetBeansProjects\ProyectoAgenda\target\classes;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-graphics\17.0.7\javafx-graphics-17.0.7.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-graphics\17.0.7\javafx-graphics-17.0.7-win.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-base\17.0.7\javafx-base-17.0.7.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-base\17.0.7\javafx-base-17.0.7-win.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-media\17.0.7\javafx-media-17.0.7.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-media\17.0.7\javafx-media-17.0.7-win.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\Luz Urbano\.m2\repository\com\microsoft\sqlserver\mssql-jdbc\11.2.0.jre11\mssql-jdbc-11.2.0.jre11.jar;C:\Users\Luz Urbano\.m2\repository\com\microsoft\azure\msal4j\1.13.0\msal4j-1.13.0.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\oauth2-oidc-sdk\9.35\oauth2-oidc-sdk-9.35.jar;C:\Users\Luz Urbano\.m2\repository\com\github\stephenc\jcip\jcip-annotations\1.0-1\jcip-annotations-1.0-1.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\content-type\2.2\content-type-2.2.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\lang-tag\1.6\lang-tag-1.6.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\nimbus-jose-jwt\9.22\nimbus-jose-jwt-9.22.jar;C:\Users\Luz Urbano\.m2\repository\net\minidev\json-smart\2.4.8\json-smart-2.4.8.jar;C:\Users\Luz Urbano\.m2\repository\net\minidev\accessors-smart\2.4.8\accessors-smart-2.4.8.jar;C:\Users\Luz Urbano\.m2\repository\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\Luz Urbano\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Luz Urbano\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.13.2.1\jackson-databind-2.13.2.1.jar;C:\Users\Luz Urbano\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.2\jackson-annotations-2.13.2.jar;C:\Users\Luz Urbano\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.13.2\jackson-core-2.13.2.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-controls\24.0.2\javafx-controls-24.0.2.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-controls\24.0.2\javafx-controls-24.0.2-win.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Hermosillo"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="user.country" value="ES"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+    <property name="sun.java.command" value="C:\Users\Luz Urbano\AppData\Local\Temp\surefire14405459390558832697\surefirebooter-20250826103913561_3.jar C:\Users\Luz Urbano\AppData\Local\Temp\surefire14405459390558832697 2025-08-26T10-39-08_812-jvmRun1 surefire-20250826103913561_1tmp surefire_0-20250826103913561_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Luz Urbano\Documents\NetBeansProjects\ProyectoAgenda\target\test-classes;C:\Users\Luz Urbano\Documents\NetBeansProjects\ProyectoAgenda\target\classes;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-graphics\17.0.7\javafx-graphics-17.0.7.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-graphics\17.0.7\javafx-graphics-17.0.7-win.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-base\17.0.7\javafx-base-17.0.7.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-base\17.0.7\javafx-base-17.0.7-win.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-media\17.0.7\javafx-media-17.0.7.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-media\17.0.7\javafx-media-17.0.7-win.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.0\junit-jupiter-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.0\junit-jupiter-api-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\platform\junit-platform-commons\1.10.0\junit-platform-commons-1.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.0\junit-jupiter-params-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.0\junit-jupiter-engine-5.10.0.jar;C:\Users\Luz Urbano\.m2\repository\org\junit\platform\junit-platform-engine\1.10.0\junit-platform-engine-1.10.0.jar;C:\Users\Luz Urbano\.m2\repository\com\microsoft\sqlserver\mssql-jdbc\11.2.0.jre11\mssql-jdbc-11.2.0.jre11.jar;C:\Users\Luz Urbano\.m2\repository\com\microsoft\azure\msal4j\1.13.0\msal4j-1.13.0.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\oauth2-oidc-sdk\9.35\oauth2-oidc-sdk-9.35.jar;C:\Users\Luz Urbano\.m2\repository\com\github\stephenc\jcip\jcip-annotations\1.0-1\jcip-annotations-1.0-1.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\content-type\2.2\content-type-2.2.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\lang-tag\1.6\lang-tag-1.6.jar;C:\Users\Luz Urbano\.m2\repository\com\nimbusds\nimbus-jose-jwt\9.22\nimbus-jose-jwt-9.22.jar;C:\Users\Luz Urbano\.m2\repository\net\minidev\json-smart\2.4.8\json-smart-2.4.8.jar;C:\Users\Luz Urbano\.m2\repository\net\minidev\accessors-smart\2.4.8\accessors-smart-2.4.8.jar;C:\Users\Luz Urbano\.m2\repository\org\ow2\asm\asm\9.1\asm-9.1.jar;C:\Users\Luz Urbano\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Luz Urbano\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.13.2.1\jackson-databind-2.13.2.1.jar;C:\Users\Luz Urbano\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.13.2\jackson-annotations-2.13.2.jar;C:\Users\Luz Urbano\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.13.2\jackson-core-2.13.2.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-controls\24.0.2\javafx-controls-24.0.2.jar;C:\Users\Luz Urbano\.m2\repository\org\openjfx\javafx-controls\24.0.2\javafx-controls-24.0.2-win.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Luz Urbano"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Luz Urbano\Documents\NetBeansProjects\ProyectoAgenda"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Luz Urbano\AppData\Local\Temp\surefire14405459390558832697\surefirebooter-20250826103913561_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12-54"/>
+    <property name="user.name" value="Luz Urbano"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="C:\netbeans-26-bin\netbeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\Luz Urbano\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\LUZURB~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="C:\Users\Luz Urbano\Documents\NetBeansProjects\ProyectoAgenda"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Microsoft MPI\Bin\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Users\Luz Urbano\AppData\Local\Programs\Python;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\170\DTS\Binn\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files\MATLAB\R2025a\runtime\win64;C:\Program Files\MATLAB\R2025a\bin;C:\Users\Luz Urbano\AppData\Local\Programs\Python\Launcher\;C:\Users\Luz Urbano\AppData\Local\Microsoft\WindowsApps;C:\Users\Luz Urbano\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Luz Urbano\.dotnet\tools;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="24.0.2+12-54"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="testAgregarPersonaCompleta" classname="daoTest.PersonaDAOTest" time="0.17"/>
+  <testcase name="testModificarTodo" classname="daoTest.PersonaDAOTest" time="0.1"/>
+  <testcase name="testAgregarDireccionEspecifica" classname="daoTest.PersonaDAOTest" time="0.42"/>
+  <testcase name="testEliminarDireccionEspecifica" classname="daoTest.PersonaDAOTest" time="0.298"/>
+  <testcase name="testEliminarPersonaCompleta" classname="daoTest.PersonaDAOTest" time="0.193"/>
+</testsuite>

@@ -1,0 +1,4 @@
+dao\PersonaDAO.class
+com\mycompany\proyectoagenda\ProyectoAgenda.class
+data\Conexion.class
+modelo\Persona.class
