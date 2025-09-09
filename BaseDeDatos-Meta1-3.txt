@@ -1,0 +1,59 @@
+-- Crear base de datos
+CREATE DATABASE AgendaCompleta;
+GO
+
+-- Usar la base de datos
+USE AgendaCompleta;
+GO
+
+-- Crear tabla Personas
+CREATE TABLE Personas (
+    id INT PRIMARY KEY IDENTITY,
+    nombre NVARCHAR(100) NOT NULL
+);
+
+-- Crear tabla Direcciones
+CREATE TABLE Direcciones (
+    id INT PRIMARY KEY IDENTITY,
+    direccion NVARCHAR(200) NOT NULL UNIQUE
+);
+
+-- Crear tabla intermedia Persona_Direccion (muchos a muchos)
+CREATE TABLE Persona_Direccion (
+    personaId INT NOT NULL,
+    direccionId INT NOT NULL,
+    PRIMARY KEY (personaId, direccionId),
+    FOREIGN KEY (personaId) REFERENCES Personas(id),
+    FOREIGN KEY (direccionId) REFERENCES Direcciones(id)
+);
+
+-- Crear tabla Telefonos
+CREATE TABLE Telefonos (
+    id INT PRIMARY KEY IDENTITY,
+    personaId INT NOT NULL,
+    telefono NVARCHAR(20) NOT NULL,
+    FOREIGN KEY (personaId) REFERENCES Personas(id)
+);
+
+-- Insertar datos de prueba
+INSERT INTO Personas (nombre) VALUES ('John Doe');
+INSERT INTO Personas (nombre) VALUES ('Jane Smith');
+
+INSERT INTO Direcciones (direccion) VALUES ('Calle Falsa 123');
+INSERT INTO Direcciones (direccion) VALUES ('Avenida Siempre Viva 456');
+
+-- Relacionar personas con direcciones
+INSERT INTO Persona_Direccion (personaId, direccionId) VALUES (1, 1);
+INSERT INTO Persona_Direccion (personaId, direccionId) VALUES (2, 1);
+INSERT INTO Persona_Direccion (personaId, direccionId) VALUES (2, 2);
+
+-- Insertar telefonos
+INSERT INTO Telefonos (personaId, telefono) VALUES (1, '555-7654321');
+INSERT INTO Telefonos (personaId, telefono) VALUES (1, '666-1234567');
+INSERT INTO Telefonos (personaId, telefono) VALUES (2, '777-8889999');
+
+-- Consultar datos
+SELECT * FROM Personas;
+SELECT * FROM Direcciones;
+SELECT * FROM Persona_Direccion;
+SELECT * FROM Telefonos;
